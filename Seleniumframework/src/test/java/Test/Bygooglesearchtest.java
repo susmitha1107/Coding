@@ -21,7 +21,7 @@ public class Bygooglesearchtest {
         Bygoolesearchpage google1 = new Bygoolesearchpage(driver);
 
         google1.product();
-        google1.search_text("shirt");
+        google1.search_text("shirt1");
         google1.search();
         google1.item();
 
